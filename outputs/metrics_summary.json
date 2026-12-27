@@ -1,0 +1,702 @@
+{
+  "cleaning": {
+    "raw_shape": [
+      180519,
+      53
+    ],
+    "after_drop_shape": [
+      180519,
+      38
+    ],
+    "dropped_columns": [
+      "Customer Email",
+      "Customer Password",
+      "Customer Fname",
+      "Customer Lname",
+      "Customer Street",
+      "Product Description",
+      "Product Status",
+      "Product Image",
+      "Order Zipcode",
+      "Order Profit Per Order",
+      "Order Item Total",
+      "Order Customer Id",
+      "Product Category Id",
+      "Order Item Cardprod Id",
+      "Order Item Product Price"
+    ],
+    "nulls_before": {
+      "Customer Lname": 8,
+      "Customer Zipcode": 3,
+      "Order Zipcode": 155679,
+      "Product Description": 180519
+    },
+    "customer_zipcode_imputed": 3,
+    "duplicates_removed": 0,
+    "multi_id_categories": [
+      "Electronics"
+    ],
+    "date_range_start": "2015-01-01 00:00:00",
+    "date_range_end": "2018-01-31 23:38:00",
+    "unique_orders": 65752,
+    "unique_customers": 20652,
+    "unique_products": 118,
+    "unique_categories": 50
+  },
+  "eda": {
+    "total_rows": 180519,
+    "active_rows_excl_canceled_fraud": 172765,
+    "canceled_or_fraud_rows": 7754,
+    "canceled_rows": 3692,
+    "suspected_fraud_rows": 4062,
+    "late_delivery_risk_count": 98977,
+    "late_delivery_risk_pct_all": 54.83,
+    "late_delivery_risk_pct_active": 57.29,
+    "delay_days_gt0_pct_all": 57.28,
+    "delay_days_gt0_pct_active": 57.29,
+    "avg_delay_days_all": 0.566,
+    "avg_delay_days_late_only": 1.618,
+    "avg_processing_days": 3.499,
+    "delivery_status_counts": {
+      "Late delivery": 98977,
+      "Advance shipping": 41592,
+      "Shipping on time": 32196,
+      "Shipping canceled": 7754
+    },
+    "delay_severity_counts": {
+      "Minor (+1d)": 60647,
+      "Early (<0d)": 43366,
+      "On Time (0d)": 33753,
+      "Moderate (+2d)": 28718,
+      "Severe (3+d)": 14035
+    },
+    "order_status_counts": {
+      "COMPLETE": 59491,
+      "PENDING_PAYMENT": 39832,
+      "PROCESSING": 21902,
+      "PENDING": 20227,
+      "CLOSED": 19616,
+      "ON_HOLD": 9804,
+      "SUSPECTED_FRAUD": 4062,
+      "CANCELED": 3692,
+      "PAYMENT_REVIEW": 1893
+    }
+  },
+  "profitability": {
+    "total_sales_gross": 36784735.01,
+    "total_sales_net": 33054402.38,
+    "total_discount": 3730378.4,
+    "total_profit": 3966902.97,
+    "overall_profit_margin_pct": 12.0,
+    "avg_order_profit": 21.97,
+    "loss_making_orders": 33784,
+    "loss_making_pct": 18.71,
+    "total_loss_amount": -3883547.35,
+    "late_orders_net_sales": 18082555.3,
+    "late_orders_profit": 2140051.68,
+    "late_orders_avg_profit": 21.62,
+    "ontime_orders_avg_profit": 22.58,
+    "top_5_categories_by_sales": {
+      "Fishing": {
+        "sales": 6226935.29,
+        "profit": 756220.77,
+        "late_rate_pct": 54.93
+      },
+      "Cleats": {
+        "sales": 3982856.5,
+        "profit": 494636.92,
+        "late_rate_pct": 54.97
+      },
+      "Camping & Hiking": {
+        "sales": 3700783.63,
+        "profit": 427455.57,
+        "late_rate_pct": 54.53
+      },
+      "Cardio Equipment": {
+        "sales": 3320250.7,
+        "profit": 383011.1,
+        "late_rate_pct": 54.5
+      },
+      "Women's Apparel": {
+        "sales": 2828708.5,
+        "profit": 350421.03,
+        "late_rate_pct": 54.56
+      }
+    },
+    "market_summary": {
+      "Europe": {
+        "orders": 50252,
+        "sales": 9769198.32,
+        "profit": 1169442.96,
+        "late_rate_pct": 55.21
+      },
+      "LATAM": {
+        "orders": 51594,
+        "sales": 9235762.09,
+        "profit": 1123321.61,
+        "late_rate_pct": 54.36
+      },
+      "Pacific Asia": {
+        "orders": 41260,
+        "sales": 7434262.65,
+        "profit": 857753.44,
+        "late_rate_pct": 55.05
+      },
+      "USCA": {
+        "orders": 25799,
+        "sales": 4553499.92,
+        "profit": 564313.78,
+        "late_rate_pct": 54.8
+      },
+      "Africa": {
+        "orders": 11614,
+        "sales": 2061679.39,
+        "profit": 252071.18,
+        "late_rate_pct": 54.59
+      }
+    },
+    "department_summary": {
+      "Fan Shop": {
+        "orders": 66861,
+        "sales": 15378581.71,
+        "profit": 1834155.44,
+        "late_rate_pct": 54.77
+      },
+      "Apparel": {
+        "orders": 48998,
+        "sales": 7167654.21,
+        "profit": 881882.93,
+        "late_rate_pct": 54.75
+      },
+      "Golf": {
+        "orders": 33220,
+        "sales": 4142100.96,
+        "profit": 497523.56,
+        "late_rate_pct": 54.78
+      },
+      "Footwear": {
+        "orders": 14525,
+        "sales": 3599468.83,
+        "profit": 410222.5,
+        "late_rate_pct": 54.73
+      },
+      "Outdoors": {
+        "orders": 9686,
+        "sales": 1125953.44,
+        "profit": 145251.46,
+        "late_rate_pct": 55.49
+      },
+      "Technology": {
+        "orders": 1465,
+        "sales": 933829.24,
+        "profit": 113170.01,
+        "late_rate_pct": 55.02
+      },
+      "Fitness": {
+        "orders": 2479,
+        "sales": 357158.26,
+        "profit": 46538.06,
+        "late_rate_pct": 55.55
+      },
+      "Discs Shop": {
+        "orders": 2026,
+        "sales": 205675.9,
+        "profit": 24193.12,
+        "late_rate_pct": 54.44
+      },
+      "Health and Beauty": {
+        "orders": 362,
+        "sales": 95358.11,
+        "profit": 9493.63,
+        "late_rate_pct": 55.8
+      },
+      "Pet Shop": {
+        "orders": 492,
+        "sales": 37318.3,
+        "profit": 3589.26,
+        "late_rate_pct": 58.94
+      },
+      "Book Shop": {
+        "orders": 405,
+        "sales": 11303.42,
+        "profit": 883.01,
+        "late_rate_pct": 56.54
+      }
+    }
+  },
+  "bottlenecks": {
+    "shipping_mode": {
+      "Same Day": {
+        "orders": 9293,
+        "scheduled_days": 0.0,
+        "real_days": 0.48,
+        "avg_delay": 0.48,
+        "late_rate_pct": 47.93,
+        "sales": 1666710.77,
+        "profit": 194182.13
+      },
+      "First Class": {
+        "orders": 26513,
+        "scheduled_days": 1.0,
+        "real_days": 2.0,
+        "avg_delay": 1.0,
+        "late_rate_pct": 100.0,
+        "sales": 4860949.75,
+        "profit": 616596.73
+      },
+      "Second Class": {
+        "orders": 33806,
+        "scheduled_days": 2.0,
+        "real_days": 3.99,
+        "avg_delay": 1.99,
+        "late_rate_pct": 79.83,
+        "sales": 6160630.92,
+        "profit": 722861.47
+      },
+      "Standard Class": {
+        "orders": 103153,
+        "scheduled_days": 4.0,
+        "real_days": 3.99,
+        "avg_delay": -0.01,
+        "late_rate_pct": 39.77,
+        "sales": 18956373.64,
+        "profit": 2272780.3
+      }
+    },
+    "top_5_regions": {
+      "Central Africa": {
+        "orders": 1616,
+        "late_rate_pct": 60.15,
+        "avg_delay": 0.63
+      },
+      "Western Europe": {
+        "orders": 25867,
+        "late_rate_pct": 58.53,
+        "avg_delay": 0.6
+      },
+      "South of  USA": {
+        "orders": 3855,
+        "late_rate_pct": 58.52,
+        "avg_delay": 0.6
+      },
+      "South Asia": {
+        "orders": 7455,
+        "late_rate_pct": 58.35,
+        "avg_delay": 0.6
+      },
+      "East Africa": {
+        "orders": 1781,
+        "late_rate_pct": 58.17,
+        "avg_delay": 0.59
+      }
+    },
+    "bottom_5_regions": {
+      "Northern Europe": {
+        "orders": 9408,
+        "late_rate_pct": 56.25,
+        "avg_delay": 0.54
+      },
+      "Southern Africa": {
+        "orders": 1100,
+        "late_rate_pct": 56.09,
+        "avg_delay": 0.48
+      },
+      "Caribbean": {
+        "orders": 7951,
+        "late_rate_pct": 55.53,
+        "avg_delay": 0.54
+      },
+      "West Africa": {
+        "orders": 3571,
+        "late_rate_pct": 54.69,
+        "avg_delay": 0.55
+      },
+      "Canada": {
+        "orders": 907,
+        "late_rate_pct": 51.6,
+        "avg_delay": 0.38
+      }
+    },
+    "top_5_countries_min200": {
+      "Ecuador": {
+        "orders": 279,
+        "late_rate_pct": 70.61,
+        "avg_delay": 0.68
+      },
+      "Mozambique": {
+        "orders": 238,
+        "late_rate_pct": 65.55,
+        "avg_delay": 0.86
+      },
+      "Irlanda": {
+        "orders": 468,
+        "late_rate_pct": 63.68,
+        "avg_delay": 0.72
+      },
+      "Malasia": {
+        "orders": 529,
+        "late_rate_pct": 62.95,
+        "avg_delay": 0.63
+      },
+      "Chile": {
+        "orders": 708,
+        "late_rate_pct": 62.71,
+        "avg_delay": 0.64
+      }
+    },
+    "top_5_categories_min200": {
+      "Lacrosse": {
+        "orders": 329,
+        "late_rate_pct": 62.61
+      },
+      "Pet Supplies": {
+        "orders": 472,
+        "late_rate_pct": 61.44
+      },
+      "Cameras": {
+        "orders": 562,
+        "late_rate_pct": 61.21
+      },
+      "Accessories": {
+        "orders": 1697,
+        "late_rate_pct": 59.75
+      },
+      "Music": {
+        "orders": 417,
+        "late_rate_pct": 59.47
+      }
+    },
+    "top_5_products_min200": {
+      "Team Golf St. Louis Cardinals Putter Grip": {
+        "orders": 297,
+        "late_rate_pct": 66.33
+      },
+      "adidas Men's Germany Black Crest Away Tee": {
+        "orders": 274,
+        "late_rate_pct": 64.23
+      },
+      "Hirzl Women's Soffft Flex Golf Glove": {
+        "orders": 287,
+        "late_rate_pct": 63.76
+      },
+      "Under Armour Men's Tech II T-Shirt": {
+        "orders": 267,
+        "late_rate_pct": 62.92
+      },
+      "Under Armour Women's Ignite PIP VI Slide": {
+        "orders": 273,
+        "late_rate_pct": 62.64
+      }
+    }
+  },
+  "root_causes": {
+    "chi2_cramers_v": {
+      "Shipping Mode": {
+        "chi2": 40058.67,
+        "p_value": 0.0,
+        "cramers_v": 0.4815
+      },
+      "Market": {
+        "chi2": 7.81,
+        "p_value": 0.09888,
+        "cramers_v": 0.0067
+      },
+      "Order Region": {
+        "chi2": 76.59,
+        "p_value": 5.847e-08,
+        "cramers_v": 0.0211
+      },
+      "Customer Segment": {
+        "chi2": 2.1,
+        "p_value": 0.3496,
+        "cramers_v": 0.0035
+      },
+      "Type": {
+        "chi2": 5.2,
+        "p_value": 0.1577,
+        "cramers_v": 0.0055
+      },
+      "Department Name": {
+        "chi2": 6.87,
+        "p_value": 0.738,
+        "cramers_v": 0.0063
+      }
+    },
+    "corr_with_late_risk": {
+      "Delivery Delay (Days)": 0.8165,
+      "Days for shipping (real)": 0.4214,
+      "Order Processing Time (Days)": 0.4061,
+      "Days for shipment (scheduled)": -0.3896,
+      "Order Hour": 0.0496,
+      "Benefit per order": -0.0046,
+      "Sales per customer": -0.0045,
+      "Profit Margin %": -0.0028,
+      "Order Month": 0.0027,
+      "Order Item Discount Rate": 0.0011,
+      "Order Item Quantity": -0.0002
+    },
+    "first_class_real_days_pct": {
+      "2": 100.0
+    },
+    "second_class_real_days_pct": {
+      "2": 20.17,
+      "3": 19.99,
+      "4": 19.99,
+      "5": 20.03,
+      "6": 19.81
+    },
+    "same_day_real_days_pct": {
+      "0": 52.07,
+      "1": 47.93
+    },
+    "same_day_cutoff_check": {
+      "orders_00_to_11_late_pct": 0.0,
+      "orders_12_to_23_late_pct": 100.0
+    },
+    "discount_bucket_avg_profit": {
+      "0%": 26.42,
+      "1-5%": 23.26,
+      "6-10%": 23.58,
+      "11-15%": 21.4,
+      "16-20%": 20.21,
+      "21%+": 18.88
+    },
+    "discount_bucket_late_rate_pct": {
+      "0%": 58.07,
+      "1-5%": 57.13,
+      "6-10%": 57.18,
+      "11-15%": 57.5,
+      "16-20%": 56.71,
+      "21%+": 58.29
+    }
+  },
+  "time_series": {
+    "yearly_summary": {
+      "2015": {
+        "orders": 59954,
+        "late_rate_pct": 57.33,
+        "avg_delay": 0.56,
+        "sales": 10620464.93,
+        "profit": 1260323.06
+      },
+      "2016": {
+        "orders": 59926,
+        "late_rate_pct": 57.48,
+        "avg_delay": 0.57,
+        "sales": 10599127.04,
+        "profit": 1253529.91
+      },
+      "2017": {
+        "orders": 50848,
+        "late_rate_pct": 56.96,
+        "avg_delay": 0.56,
+        "sales": 10140401.1,
+        "profit": 1260204.06
+      },
+      "2018": {
+        "orders": 2037,
+        "late_rate_pct": 58.66,
+        "avg_delay": 0.61,
+        "sales": 284672.01,
+        "profit": 32363.6
+      }
+    },
+    "peak_late_month": "2016-06",
+    "peak_late_month_pct": 59.31,
+    "lowest_late_month": "2016-07",
+    "lowest_late_month_pct": 55.17,
+    "peak_dow": "Monday",
+    "peak_dow_pct": 57.81,
+    "lowest_dow": "Tuesday",
+    "lowest_dow_pct": 56.59,
+    "peak_hour": 12,
+    "peak_hour_pct": 62.38,
+    "lowest_hour": 6,
+    "lowest_hour_pct": 52.84,
+    "note_2018": "2018 covers January only (partial year, 2,000+ lines)."
+  },
+  "ml_modeling": {
+    "split_method": "GroupShuffleSplit (grouped by Order Id, 80/20)",
+    "unique_train_orders": 50317,
+    "unique_test_orders": 12580,
+    "best_model": "XGBoost",
+    "features_numeric": [
+      "Days for shipment (scheduled)",
+      "Product Price",
+      "Order Item Quantity",
+      "Order Item Discount Rate",
+      "Sales",
+      "Order Month",
+      "Order DayOfWeek Num",
+      "Order Hour",
+      "Is_Weekend",
+      "Latitude",
+      "Longitude"
+    ],
+    "features_categorical": [
+      "Shipping Mode",
+      "Type",
+      "Market",
+      "Order Region",
+      "Customer Segment",
+      "Department Name",
+      "Category Name"
+    ],
+    "train_size": 138493,
+    "test_size": 34272,
+    "model_comparison": [
+      {
+        "Model": "Logistic Regression",
+        "Accuracy": 0.7067,
+        "Precision": 0.8864,
+        "Recall": 0.5624,
+        "F1-Score": 0.6882,
+        "ROC-AUC": 0.7448,
+        "PR-AUC": 0.8369
+      },
+      {
+        "Model": "Decision Tree",
+        "Accuracy": 0.7141,
+        "Precision": 0.8789,
+        "Recall": 0.5837,
+        "F1-Score": 0.7015,
+        "ROC-AUC": 0.7687,
+        "PR-AUC": 0.8268
+      },
+      {
+        "Model": "Random Forest",
+        "Accuracy": 0.7186,
+        "Precision": 0.8902,
+        "Recall": 0.5829,
+        "F1-Score": 0.7045,
+        "ROC-AUC": 0.7704,
+        "PR-AUC": 0.8528
+      },
+      {
+        "Model": "XGBoost",
+        "Accuracy": 0.7138,
+        "Precision": 0.8654,
+        "Recall": 0.5951,
+        "F1-Score": 0.7053,
+        "ROC-AUC": 0.7738,
+        "PR-AUC": 0.8551
+      }
+    ],
+    "shipping_mode_only_baseline": {
+      "Accuracy": 0.6919,
+      "ROC-AUC": 0.7384,
+      "F1-Score": 0.6671
+    },
+    "best_confusion_matrix": [
+      [
+        12725,
+        1825
+      ],
+      [
+        7985,
+        11737
+      ]
+    ],
+    "top_10_features": [
+      {
+        "feature": "Days for shipment (scheduled)",
+        "importance": 0.4259
+      },
+      {
+        "feature": "Shipping Mode_First Class",
+        "importance": 0.223
+      },
+      {
+        "feature": "Shipping Mode_Same Day",
+        "importance": 0.0508
+      },
+      {
+        "feature": "Shipping Mode_Second Class",
+        "importance": 0.0302
+      },
+      {
+        "feature": "Order Hour",
+        "importance": 0.023
+      },
+      {
+        "feature": "Shipping Mode_Standard Class",
+        "importance": 0.0152
+      },
+      {
+        "feature": "Order Region_US Center",
+        "importance": 0.0048
+      },
+      {
+        "feature": "Order Region_Eastern Europe",
+        "importance": 0.0045
+      },
+      {
+        "feature": "Order Region_West of USA",
+        "importance": 0.0041
+      },
+      {
+        "feature": "Order Region_East of USA",
+        "importance": 0.0041
+      }
+    ],
+    "top_feature_groups": {
+      "Days for shipment (scheduled)": 0.4259,
+      "Shipping Mode": 0.3193,
+      "Order Region": 0.0798,
+      "Category Name": 0.0658,
+      "Order Hour": 0.023,
+      "Department Name": 0.0212,
+      "Market": 0.018,
+      "Type": 0.0137
+    },
+    "risk_tier_calibration": {
+      "Low": {
+        "orders": 4000,
+        "actual_late_rate_pct": 29.25,
+        "sales_usd": 747290.45
+      },
+      "Medium": {
+        "orders": 17145,
+        "actual_late_rate_pct": 40.73,
+        "sales_usd": 3159189.16
+      },
+      "High": {
+        "orders": 1113,
+        "actual_late_rate_pct": 70.17,
+        "sales_usd": 203810.29
+      },
+      "Critical": {
+        "orders": 12014,
+        "actual_late_rate_pct": 89.8,
+        "sales_usd": 2195654.15
+      }
+    },
+    "classification_report": {
+      "0": {
+        "precision": 0.6144374698213424,
+        "recall": 0.8745704467353952,
+        "f1-score": 0.7217810550198526,
+        "support": 14550.0
+      },
+      "1": {
+        "precision": 0.8654328270166642,
+        "recall": 0.5951221985599838,
+        "f1-score": 0.7052637904098065,
+        "support": 19722.0
+      },
+      "accuracy": 0.7137605042016807,
+      "macro avg": {
+        "precision": 0.7399351484190033,
+        "recall": 0.7348463226476896,
+        "f1-score": 0.7135224227148296,
+        "support": 34272.0
+      },
+      "weighted avg": {
+        "precision": 0.758874048795611,
+        "recall": 0.7137605042016807,
+        "f1-score": 0.7122761095063334,
+        "support": 34272.0
+      }
+    }
+  }
+}

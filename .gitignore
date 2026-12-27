@@ -1,0 +1,20 @@
+# Large raw/processed datasets (download from Kaggle & run pipeline to regenerate)
+data/*.csv
+data/*.zip
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

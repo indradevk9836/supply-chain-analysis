@@ -1,0 +1,112 @@
+Feature,Importance
+Days for shipment (scheduled),0.4259264
+Shipping Mode_First Class,0.22300602
+Shipping Mode_Same Day,0.05081502
+Shipping Mode_Second Class,0.030240502
+Order Hour,0.023014616
+Shipping Mode_Standard Class,0.015218605
+Order Region_US Center,0.004802255
+Order Region_Eastern Europe,0.0044529117
+Order Region_West of USA,0.004119213
+Order Region_East of USA,0.004091157
+Order Region_West Asia,0.004029619
+Market_Africa,0.003927216
+Order Region_Oceania,0.0038829455
+Order Region_West Africa,0.003846359
+Market_USCA,0.0037557709
+Market_Europe,0.0037226637
+Order Region_Northern Europe,0.0036740575
+Market_LATAM,0.0036490278
+Order Region_Caribbean,0.0035902348
+Latitude,0.0035643985
+Type_DEBIT,0.0035403357
+Order Region_Southern Europe,0.0035281363
+Longitude,0.0035132917
+Type_PAYMENT,0.0034787867
+Order DayOfWeek Num,0.0034617125
+Order Region_South America,0.0034474588
+Order Month,0.0034089885
+Order Region_South Asia,0.0034012974
+Type_CASH,0.0033967423
+Is_Weekend,0.0033840404
+Order Region_Western Europe,0.0033075216
+Order Region_East Africa,0.0033074406
+Type_TRANSFER,0.003244341
+Order Region_North Africa,0.0032353578
+Order Region_Central Africa,0.0032244998
+Customer Segment_Home Office,0.0032188883
+Customer Segment_Corporate,0.0031307414
+Order Region_Southern Africa,0.0030968376
+Order Region_Central America,0.0030895802
+Order Region_Southeast Asia,0.003018788
+Market_Pacific Asia,0.0029230812
+Order Region_Canada,0.0028166045
+Customer Segment_Consumer,0.0027551742
+Category Name_Men's Footwear,0.0027141129
+Order Region_Central Asia,0.002712904
+Order Region_Eastern Asia,0.0025481512
+Category Name_Cleats,0.0025411411
+Order Region_South of  USA,0.0025301885
+Department Name_Discs Shop,0.0024814552
+Category Name_Water Sports,0.0024553214
+Category Name_Electronics,0.0024417457
+Category Name_Accessories,0.0024299584
+Category Name_Shop By Sport,0.0024216007
+Department Name_Fan Shop,0.0024082314
+Category Name_Crafts,0.0023881723
+Category Name_Indoor/Outdoor Games,0.002367159
+Department Name_Fitness,0.0023475527
+Department Name_Technology,0.0023452234
+Department Name_Apparel,0.0022042824
+Category Name_Consumer Electronics,0.0021836294
+Category Name_Women's Apparel,0.0021508706
+Category Name_Fishing,0.0021398966
+Category Name_Fitness Accessories,0.0020960895
+Category Name_Golf Shoes,0.0020921878
+Category Name_Toys,0.002064851
+Department Name_Golf,0.0020540531
+Department Name_Footwear,0.002045087
+Sales,0.0019713873
+Category Name_Sporting Goods,0.0018362367
+Category Name_Video Games,0.001827174
+Product Price,0.001729461
+Category Name_Girls' Apparel,0.0017155841
+Order Item Quantity,0.0016884914
+Category Name_Soccer,0.0015689691
+Category Name_Strength Training,0.0015625084
+Order Item Discount Rate,0.0015420461
+Category Name_Cardio Equipment,0.0015314342
+Category Name_Hunting & Shooting,0.0015158601
+Department Name_Book Shop,0.0015150814
+Category Name_Trade-In,0.0014878621
+Category Name_Lacrosse,0.0014744594
+Category Name_Men's Golf Clubs,0.0013817928
+Category Name_Men's Clothing,0.0013189195
+Department Name_Outdoors,0.0013096818
+Department Name_Pet Shop,0.0013041329
+Category Name_As Seen on  TV!,0.0013025729
+Category Name_Cameras,0.001246383
+Category Name_Hockey,0.0012351276
+Department Name_Health and Beauty,0.0012083629
+Category Name_Golf Gloves,0.0011996818
+Category Name_Kids' Golf Clubs,0.0011780218
+Category Name_Baseball & Softball,0.0010927008
+Category Name_Garden,0.0010320063
+Category Name_Tennis & Racquet,0.0010065208
+Category Name_DVDs,0.0009768042
+Category Name_Women's Golf Clubs,0.0009637813
+Category Name_Camping & Hiking,0.0008875453
+Category Name_Basketball,0.00088624464
+Category Name_Music,0.00088194443
+Category Name_Boxing & MMA,0.0008050252
+Category Name_Golf Balls,0.00075696246
+Category Name_Golf Apparel,0.00063668774
+Category Name_Baby,0.0
+Category Name_Children's Clothing,0.0
+Category Name_Computers,0.0
+Category Name_Books,0.0
+Category Name_CDs,0.0
+Category Name_Health and Beauty,0.0
+Category Name_Golf Bags & Carts,0.0
+Category Name_Pet Supplies,0.0
+Category Name_Women's Clothing,0.0
