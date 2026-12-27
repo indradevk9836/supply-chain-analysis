@@ -26,13 +26,30 @@ Frequent **shipping delays deviating from scheduled delivery windows** hurt cust
 
 ---
 
+## Visual Highlights
+
+### Shipping Mode Bottlenecks & SLA Mismatch
+![Shipping Mode Bottlenecks](outputs/figures/04_shipping_mode_bottlenecks.png)
+
+### Root Cause Analysis & Actual vs. Scheduled Transit Matrix
+![Root Cause Analysis](outputs/figures/07_root_cause_analysis.png)
+
+### Machine Learning Benchmark (Order-Level `GroupShuffleSplit`)
+![ML Model Comparison](outputs/figures/09_ml_model_comparison.png)
+
+### Strategic Priority Matrix (Risk × Profitability)
+![Strategic Priority Matrix](outputs/figures/11_risk_segment_matrix.png)
+
+---
+
 ## Project Structure
 
 ```text
 supply-chain-analysis/
+├── app.py                                # Interactive Streamlit dashboard & live ML predictor
 ├── data/
-│   ├── DataCoSupplyChainDataset.csv      # Raw dataset (180,519 x 53)
-│   └── cleaned_supply_chain.csv          # Cleaned & feature-engineered dataset (180,519 x 60)
+│   ├── DataCoSupplyChainDataset.csv      # Raw dataset (ignored via .gitignore)
+│   └── cleaned_supply_chain.csv          # Cleaned & engineered dataset (ignored via .gitignore)
 ├── outputs/
 │   ├── figures/                          # 11 publication-quality charts (PNG, 180 DPI)
 │   │   ├── 01_delivery_status_and_risk.png
@@ -71,6 +88,11 @@ Because the raw and cleaned CSV files are large (~91 MB and ~83 MB), they are ex
 Install dependencies:
 ```bash
 pip install -r requirements.txt
+```
+
+### Launch the Interactive Streamlit Dashboard
+```bash
+streamlit run app.py
 ```
 
 ### Run the Full Pipeline
